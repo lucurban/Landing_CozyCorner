@@ -6,28 +6,55 @@
 
     <title>Cozy Corner</title>
 
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <header>
-      <p>Cozy Corner</p>
+    <header class="header">
+      <a href="index.html" class="header__logo">
+        <span class="header__logo-highlight">Cozy</span> Corner
+      </a>
 
-      <nav>
-        <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Featured</a></li>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">More</a></li>
+      <nav class="header__menu">
+        <ul class="header__list">
+          <li class="header__item">
+            <a
+              href="#"
+              class="header__link header__link--active"
+              aria-current="page"
+              >Home</a
+            >
+          </li>
+          <li class="header__item">
+            <a href="#" class="header__link">About</a>
+          </li>
+          <li class="header__item">
+            <a href="#" class="header__link">Featured</a>
+          </li>
+          <li class="header__item">
+            <a href="#" class="header__link">Blog</a>
+          </li>
+          <li class="header__item">
+            <a href="#" class="header__link">More</a>
+          </li>
         </ul>
       </nav>
 
-      <a href="#">
-        <img src="images/search.svg" alt="Search" />
-      </a>
+      <search class="header__search">
+        <a href="#" class="header__search-link"
+          ><img src="images/search.svg" alt="Search"
+        /></a>
+      </search>
 
-      <a href="#" class="btn_sign_in">Sign In</a>
-      <a href="#" class="btn_sign_up">Sign Up</a>
+      <div class="header__buttons">
+        <a href="#" class="header__button header__button--signin">Sign In</a>
+        <a href="#" class="header__button header__button--signup">Sign Up</a>
+      </div>
     </header>
+
+    <main>
+      <section></section>
+
+      <section></section>
+    </main>
   </body>
 </html>

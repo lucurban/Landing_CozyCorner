@@ -11,6 +11,8 @@ Thumbs.db
 *.temp
 *.swp
 
-# Archivos de texto
-*.docx#
+# Documentos Word
 *.docx
+
+# Archivos temporales de LibreOffice
+.~lock.*#
