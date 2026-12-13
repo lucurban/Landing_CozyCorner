@@ -14,7 +14,7 @@
         <span class="header__logo-highlight">Cozy</span> Corner
       </a>
 
-      <nav class="header__menu">
+      <nav class="header__menu" aria-label="Main navigation">
         <ul class="header__list">
           <li class="header__item">
             <a
@@ -39,11 +39,11 @@
         </ul>
       </nav>
 
-      <search class="header__search">
+      <div class="header__search">
         <a href="#" class="header__search-link"
-          ><img src="images/search.svg" alt="Search"
+          ><img src="images/search.svg" alt=""
         /></a>
-      </search>
+      </div>
 
       <div class="header__buttons">
         <a href="#" class="header__button header__button--signin">Sign In</a>
@@ -52,9 +52,76 @@
     </header>
 
     <main>
-      <section></section>
+      <section class="hero">
+        <img
+          class="hero__image"
+          src="images/Placeholder.jpg"
+          alt="Modern coworking space with shared workstations"
+        />
 
-      <section></section>
+        <div class="hero__content">
+          <h1 class="hero__title">
+            Find your comfort working zone with Cozy Corner
+          </h1>
+
+          <p class="hero__description">
+            Change your work environment by using a co-working place, to meet
+            new people and gain a new network
+          </p>
+
+          <ul class="hero__list">
+            <li class="hero__item">
+              <img src="images/Check.svg" alt="" />
+              Virtual Office Setup
+            </li>
+
+            <li class="hero__item">
+              <img src="images/Check.svg" alt="" />
+              Open Workspace
+            </li>
+
+            <li class="hero__item">
+              <img src="images/Check.svg" alt="" />
+              Space for Event
+            </li>
+
+            <li class="hero__item">
+              <img src="images/Check.svg" alt="" />
+              Chill Out Zone
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="features">
+        <article class="features__item">
+          <img class="features__image" src="images/Location.svg" alt="" />
+
+          <h2 class="features__title">20+ Locations</h2>
+
+          <p class="features__description">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+        </article>
+
+        <article class="features__item">
+          <img class="features__image" src="images/Room.svg" alt="" />
+
+          <h2 class="features__title">324 Rooms Available</h2>
+
+          <p class="features__description">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+        </article>
+
+        <article class="features__item">
+          <img class="features__image" src="images/wifi.svg" alt="" />
+          <h2 class="features__title">100% Internet Connected</h2>
+          <p class="features__description">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </p>
+        </article>
+      </section>
     </main>
   </body>
 </html>
